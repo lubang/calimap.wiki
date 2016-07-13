@@ -22,3 +22,7 @@
 	}]
     }
 ```
+
+* 기능 2. 오늘의 한마디
+  * METHOD: GET => /api/v1/alphabet/today
+  * RETURN: JSON 기능1과 동일
