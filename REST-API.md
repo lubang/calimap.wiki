@@ -3,7 +3,8 @@
 * 기능 1. 알파벳을 전달하면 알파벳 문자열 그림 & 메타정보(centre, lat/long) 전달
 
     METHOD: GET => /api/v1/alphabet?text=calicali
-    RETURN: JSON   
+    RETURN: JSON
+```json   
     { 
 	"text": "abc",
 	"cali": [{
@@ -21,3 +22,4 @@
 		"zoom": 4 // 1~16
 	}]
     }
+```
